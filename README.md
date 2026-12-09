@@ -1,6 +1,7 @@
 # TLDR-Grep (TLDR-OKF)
 
 **Teach any coding model to read your code function by function — not grep 400-line windows full of comments and dead code.**
+**An Open Knowledge Format Skill.**
 
 Your model inherits this skill, opens your repo, and understands how it actually runs. Output = evidence-cited understanding and depth analysis of your codebase so your Agent knows the code inside out.
 
