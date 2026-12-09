@@ -1,6 +1,6 @@
 # TLDR-OKF — Function-First Explorer
 
-**Teach any coding model to read your code function by function — not grep, then 400-line windows full of comments.**
+**Teach any coding model to read your code function by function — not grep 400-line windows full of comments and dead code.**
 
 Your model inherits this skill, opens your repo, and understands how it actually runs. Output = evidence-cited understanding + next steps. No files generated in your repo.
 
