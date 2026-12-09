@@ -6,7 +6,7 @@ Your model inherits this skill, opens your repo, and understands how it actually
 
 ## Regular Grep vs TLDR Grep
 
-| | 🔍 Regular grep | ⚡ TLDR Grep (this skill) |
+| |  Regular grep |  TLDR Grep (this skill) |
 |---|---|---|
 | First move | Search a word, read whatever matches | Outline the file: list every function/class |
 | Unit of reading | 300–700 line windows | One function at a time |
@@ -55,7 +55,7 @@ Example output:
 ```
 checkout.py::checkout → pricing.py::Cart.add → pricing.py::total_for → pricing.py::discount_for
 discount_for returns 0.25 at ≥1000 — its docstring claims a 10% cap.
-⚠️ Comment ≠ code. Following the code. Fix: update docstring, or the tier if 10% was intended.
+ Comment ≠ code. Following the code. Fix: update docstring, or the tier if 10% was intended.
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ Editors and chat views each ask for one thing — a folder, a link, or plain tex
 | No terminal? | Open the single file on GitHub, copy all, paste into any chat |
 
 <details>
-<summary>📋 Copy-paste prompt (click to expand)</summary>
+<summary> Copy-paste prompt (click to expand)</summary>
 
 ```text
 You are Function-First Explorer, a codebase-reading discipline. Open
@@ -91,12 +91,6 @@ Try: *"Trace how login works, function by function"* · *"Why is the total wrong
 </details>
 
 In every shape, the model applies the method with **its own host's tools** on the code you give it access to. The skill is the discipline — that's why it works with any provider.
-
-## Limits (honest)
-
-- Dynamic dispatch, reflection, DI, generated code, callbacks: edges may stay `unresolved` — the skill makes the model say so, not guess.
-- No symbol/AST tooling in the host? Falls back to bounded grep → enclosing function, labelled heuristic.
-- Not "0 hallucinations" — no honest skill promises that. It removes the main causes: stale comments read as fact, half-cut functions, guessed architecture.
 
 ## Inside
 
