@@ -1,6 +1,6 @@
 ---
 okf_version: "0.3"
-title: Function-First Explorer
+title: TLDR-Grep
 description: A portable agent skill, written as an OKF bundle, that teaches coding agents to understand a repository through its functions, signatures and call edges instead of line-range reading and comments.
 license: Apache-2.0
 ---
@@ -20,7 +20,7 @@ license: Apache-2.0
 
 # Maintainer scripts (outside the bundle)
 
-* [scripts/build-single.sh](../scripts/build-single.sh) - Rebuilds the generated single-file copy `../function-first-explorer.md` from this bundle
+* [scripts/build-single.sh](../scripts/build-single.sh) - Rebuilds the generated single-file copy `../tldr-grep.md` from this bundle
 * [scripts/validate.sh](../scripts/validate.sh) - Conformance check for this bundle (see [conformance validation](./guides/conformance-validation.md))
 
 # History

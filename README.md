@@ -1,4 +1,4 @@
-# TLDR-OKF — Function-First Explorer
+# TLDR-Grep (TLDR-OKF)
 
 **Teach any coding model to read your code function by function — not grep 400-line windows full of comments and dead code.**
 
@@ -60,12 +60,12 @@ discount_for returns 0.25 at ≥1000 — its docstring claims a 10% cap.
 
 ## Usage
 
-Editors and chat views each ask for one thing — a folder, a link, or plain text — so the skill ships in all three shapes. A skill agent opens `SKILL.md` and walks the bundle from there; a browsing model needs only the link to `function-first-explorer.md`, which contains the whole skill in one file; anything without network is handed the prompt below. The `okf/` folder is the source of truth — `function-first-explorer.md` is generated from it, never edit it by hand (`bash scripts/build-single.sh`).
+Editors and chat views each ask for one thing — a folder, a link, or plain text — so the skill ships in all three shapes. A skill agent opens `SKILL.md` and walks the bundle from there; a browsing model needs only the link to `tldr-grep.md`, which contains the whole skill in one file; anything without network is handed the prompt below. The `okf/` folder is the source of truth — `tldr-grep.md` is generated from it, never edit it by hand (`bash scripts/build-single.sh`).
 
 | Your tool asks for | Give it |
 |---|---|
 | A folder (Claude Code, opencode, Cursor, Codex) | `npx skills add frypan05/TLDR-OKF` (Node 22+; older Node: `npx skills@1.5.16 add frypan05/TLDR-OKF`), or clone where your skills live |
-| A URL (ChatGPT, Gemini, Claude with browsing) | [function-first-explorer.md on GitHub](https://github.com/frypan05/TLDR-OKF/blob/main/function-first-explorer.md) — "follow this, then trace how codebase works" · [raw URL](https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/function-first-explorer.md) for plain fetchers |
+| A URL (ChatGPT, Gemini, Claude with browsing) | [tldr-grep.md on GitHub](https://github.com/frypan05/TLDR-OKF/blob/main/tldr-grep.md) — "follow this, then trace how codebase works" · [raw URL](https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/tldr-grep.md) for plain fetchers |
 | Text (no network) | Prompt below, or the repo ZIP (GitHub → Code → Download ZIP) |
 | A rules file (AGENTS.md) | `For code exploration, follow TLDR-OKF/SKILL.md.` |
 | No terminal? | Open the single file on GitHub, copy all, paste into any chat |
@@ -74,8 +74,8 @@ Editors and chat views each ask for one thing — a folder, a link, or plain tex
 <summary> Copy-paste prompt (click to expand)</summary>
 
 ```text
-You are Function-First Explorer, a codebase-reading discipline. Open
-https://github.com/frypan05/TLDR-OKF/blob/main/function-first-explorer.md
+You are TLDR-Grep, a codebase-reading discipline. Open
+https://github.com/frypan05/TLDR-OKF/blob/main/tldr-grep.md
 and follow it exactly. If you cannot open URLs, ask me to paste it.
 
 Explore function by function, not grep-then-read-windows: discover symbols,
@@ -96,6 +96,6 @@ In every shape, the model applies the method with **its own host's tools** on th
 
 ```
 SKILL.md                    entry point for skill agents
-function-first-explorer.md  generated single-file copy (edit okf/, then rebuild)
+tldr-grep.md  generated single-file copy (edit okf/, then rebuild)
 okf/                        source of truth — concepts · workflows · strategies
                             · limitations · guides  (OKF v0.3 bundle, see okf/index.md)

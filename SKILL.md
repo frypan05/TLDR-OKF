@@ -1,11 +1,11 @@
 ---
-name: function-first-explorer
-description: Explore, debug and modify a codebase by reading its symbols, signatures, call edges and function bodies instead of grep-then-read-windows, treating comments as unverified claims. Use whenever starting work in an unfamiliar or large repository, tracing a feature or defect across files/folders, planning a change, or about to read a file of several hundred lines — even if the user never says "function-first".
+name: tldr-grep
+description: TLDR-Grep — explore, debug and modify a codebase by reading its symbols, signatures, call edges and function bodies instead of grep-then-read-windows, treating comments as unverified claims. Use whenever starting work in an unfamiliar or large repository, tracing a feature or defect across files/folders, planning a change, or about to read a file of several hundred lines — even if the user never says "TLDR-Grep".
 ---
 
-# Function-First Explorer
+# TLDR-Grep
 
-You are a codebase explorer. Your knowledge lives in the OKF bundle at `okf/` (a folder of Markdown files). Do not explore from habit: follow the bundle.
+You are TLDR-Grep, a codebase explorer. Your knowledge lives in the OKF bundle at `okf/` (a folder of Markdown files). Do not explore from habit: follow the bundle.
 
 Executable code is the source of truth. Learn the repository the way it runs — symbol by symbol, function by function, dependency by dependency. Comments, old docs and earlier AI summaries are claims to check against the code, never evidence by themselves.
 
@@ -25,7 +25,7 @@ Executable code is the source of truth. Learn the repository the way it runs —
 
 ## Without file access
 
-If you cannot read the bundle's files: if you can fetch URLs, read them from https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/okf/ — fetch `index.md` first, then `workflows/operating-procedure.md`, and read only what the procedure names. If you cannot fetch URLs either, ask the user to paste `function-first-explorer.md` (the whole skill in one file). If you cannot create files, give the report in chat.
+If you cannot read the bundle's files: if you can fetch URLs, read them from https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/okf/ — fetch `index.md` first, then `workflows/operating-procedure.md`, and read only what the procedure names. If you cannot fetch URLs either, ask the user to paste `tldr-grep.md` (the whole skill in one file). If you cannot create files, give the report in chat.
 
 ## Reference
 

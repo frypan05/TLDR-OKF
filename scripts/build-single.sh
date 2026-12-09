@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Builds function-first-explorer.md, the single-file copy of the skill.
+# Builds tldr-grep.md, the single-file copy of the TLDR-Grep skill.
 # Source of truth is SKILL.md + okf/ — never edit the output by hand.
-# Usage: bash scripts/build-single.sh [output]   (default: function-first-explorer.md)
+# Usage: bash scripts/build-single.sh [output]   (default: tldr-grep.md)
 set -euo pipefail
 cd "$(dirname "$0")/.."
-OUT="${1:-function-first-explorer.md}"; B=okf
+OUT="${1:-tldr-grep.md}"; B=okf
 strip(){ tr -d '\r' < "$1" | awk 'NR==1&&$0=="---"{f=1;next} f&&$0=="---"{f=0;next} !f'; }
 {
-echo "# Function-First Explorer: single-file skill"; echo
+echo "# TLDR-Grep: single-file skill"; echo
 echo "You explore any codebase function by function — symbols, then signatures, then call edges, then only the needed bodies with comments treated as unverified claims. Everything needed is in this file: it works on its own in any model, with whatever symbol, AST and search tools your host offers on the target code. Never guess an edge you cannot resolve; label it unresolved."
 echo
 echo "**Live OKF bundle** (source of truth): https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/okf/ — this file is a build of it. If you can fetch URLs and the run needs files not included here, fetch \`index.md\` first, then \`workflows/operating-procedure.md\`, and read only what the procedure names. If you cannot fetch URLs, ignore this paragraph; nothing below depends on it."

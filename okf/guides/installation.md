@@ -8,7 +8,7 @@ timestamp: 2026-12-09T00:00:00Z
 
 # Three shapes, one source
 
-Editors and chat views each ask for one thing — a folder, a link, or plain text — so the skill ships in all three shapes. A skill agent opens `SKILL.md` and walks the bundle from there; a browsing model needs only the link to `function-first-explorer.md`, which contains the whole skill in one file and does the rest on its own; anything without network is handed the prompt in the README Usage section. The `okf/` folder is the source of truth: `function-first-explorer.md` is a generated single-file copy — never edit it by hand (`bash scripts/build-single.sh` rebuilds it).
+Editors and chat views each ask for one thing — a folder, a link, or plain text — so the skill ships in all three shapes. A skill agent opens `SKILL.md` and walks the bundle from there; a browsing model needs only the link to `tldr-grep.md`, which contains the whole skill in one file and does the rest on its own; anything without network is handed the prompt in the README Usage section. The `okf/` folder is the source of truth: `tldr-grep.md` is a generated single-file copy — never edit it by hand (`bash scripts/build-single.sh` rebuilds it).
 
 The skill is a method, not a program: in every shape the model applies it with whatever symbol, AST and search tools its own host offers on the target code. There is no bundled helper to install.
 
@@ -18,11 +18,11 @@ The skill is a method, not a program: in every shape the model applies it with w
 
 # URL shape (browsing models)
 
-Point the model at `https://github.com/frypan05/TLDR-OKF/blob/main/function-first-explorer.md` (or the `raw.githubusercontent.com` URL for plain fetchers) and tell it to follow the file, then give the task. The model still needs read access to your code through its host (pasted files, a connected workspace, or an agent host) — the URL carries the skill, not your repository.
+Point the model at `https://github.com/frypan05/TLDR-OKF/blob/main/tldr-grep.md` (or the `raw.githubusercontent.com` URL for plain fetchers) and tell it to follow the file, then give the task. The model still needs read access to your code through its host (pasted files, a connected workspace, or an agent host) — the URL carries the skill, not your repository.
 
 # Text shape (no network)
 
-Paste the prompt from the README, or paste the whole `function-first-explorer.md`. Same method, same honesty rules.
+Paste the prompt from the README, or paste the whole `tldr-grep.md`. Same method, same honesty rules.
 
 # What installation does not do
 
