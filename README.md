@@ -109,4 +109,4 @@ scripts/build-single.sh     rebuilds the single file
 scripts/validate.sh         bash scripts/validate.sh okf   → conformance check
 ```
 
-Your repos need no `.okf/` folder; the skill writes nothing into them. Apache-2.0 · [OKF](https://okf.md/quickstart/)
+Your repos need no `.okf/` folder, and exploration creates no files in them — code edits happen only as the final, verified step when the task asks for one. Apache-2.0 · [OKF](https://okf.md/quickstart/)
