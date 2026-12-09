@@ -2,7 +2,7 @@
 
 **Teach any coding model to read your code function by function — not grep 400-line windows full of comments and dead code.**
 
-Your model inherits this skill, opens your repo, and understands how it actually runs. Output = evidence-cited understanding + next steps. No files generated in your repo.
+Your model inherits this skill, opens your repo, and understands how it actually runs. Output = evidence-cited understanding and depth analysis of your codebase so your Agent knows the code inside out.
 
 ## Regular Grep vs TLDR Grep
 
@@ -22,7 +22,7 @@ Grep isn't banned — it's the right tool for strings, config keys, env vars, SQ
 
 ## Metrics (measured, synthetic files · tokens ≈ chars ÷ 4)
 
-**Big comment-heavy file — 1,680 lines, 95% comments, 40 functions** (worst case, by design):
+**Big comment-heavy file — 1,680 lines, 45% comments, 40 functions** (worst case, by design):
 
 | Method | Lines read | Est. tokens | vs TLDR |
 |---|---:|---:|---:|
@@ -65,7 +65,7 @@ Editors and chat views each ask for one thing — a folder, a link, or plain tex
 | Your tool asks for | Give it |
 |---|---|
 | A folder (Claude Code, opencode, Cursor, Codex) | `npx skills add frypan05/TLDR-OKF` (Node 22+; older Node: `npx skills@1.5.16 add frypan05/TLDR-OKF`), or clone where your skills live |
-| A URL (ChatGPT, Gemini, Claude with browsing) | [function-first-explorer.md on GitHub](https://github.com/frypan05/TLDR-OKF/blob/main/function-first-explorer.md) — "follow this, then trace how checkout works" · [raw URL](https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/function-first-explorer.md) for plain fetchers |
+| A URL (ChatGPT, Gemini, Claude with browsing) | [function-first-explorer.md on GitHub](https://github.com/frypan05/TLDR-OKF/blob/main/function-first-explorer.md) — "follow this, then trace how codebase works" · [raw URL](https://raw.githubusercontent.com/frypan05/TLDR-OKF/main/function-first-explorer.md) for plain fetchers |
 | Text (no network) | Prompt below, or the repo ZIP (GitHub → Code → Download ZIP) |
 | A rules file (AGENTS.md) | `For code exploration, follow TLDR-OKF/SKILL.md.` |
 | No terminal? | Open the single file on GitHub, copy all, paste into any chat |
@@ -99,8 +99,3 @@ SKILL.md                    entry point for skill agents
 function-first-explorer.md  generated single-file copy (edit okf/, then rebuild)
 okf/                        source of truth — concepts · workflows · strategies
                             · limitations · guides  (OKF v0.3 bundle, see okf/index.md)
-scripts/build-single.sh     rebuilds the single file
-scripts/validate.sh         bash scripts/validate.sh okf   → conformance check
-```
-
-Your repos need no `.okf/` folder, and exploration creates no files in them — code edits happen only as the final, verified step when the task asks for one. Apache-2.0 · [OKF](https://okf.md/quickstart/)
